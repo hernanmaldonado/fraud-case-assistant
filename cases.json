@@ -1,0 +1,210 @@
+[
+  {
+    "case_id": "C-001",
+    "case_type": "merchant",
+    "merchant_category": "furniture",
+    "lease_amount": 2400,
+    "account_age_days": 21,
+    "notes": "Merchant onboarded 3 wks ago. 14 leases in last 5 days, all between $2,300-$2,500, all same sofa SKU. 9 of 14 customers share 2 phone numbers. No delivery confirmations on file. Merchant owner not returning calls since Tues.",
+    "expected_action": "decline",
+    "key_facts": [
+      "shared phone numbers across customers",
+      "no delivery confirmations"
+    ]
+  },
+  {
+    "case_id": "C-002",
+    "case_type": "customer",
+    "merchant_category": "electronics",
+    "lease_amount": 1850,
+    "account_age_days": 0,
+    "notes": "App submitted 11/12 9:42pm for 2 MacBooks at ElectroMax kiosk. SSN issued 2021 per SSA table, DOB says 1978. VoIP burner num active 48hrs. Called cust to verify, disconnected immediately when asked prev zip.",
+    "expected_action": "decline",
+    "key_facts": [
+      "SSN issuance mismatch with DOB",
+      "VoIP burner number and call disconnect"
+    ]
+  },
+  {
+    "case_id": "C-003",
+    "case_type": "merchant",
+    "merchant_category": "tires_and_auto",
+    "lease_amount": 1620,
+    "account_age_days": 12,
+    "notes": "Apex Tire & Rim (onboarded Oct 28). 8 funded apps on 11/10-11/11 all submitted from same static IP at store tablet. VINs entered on 4 apps belong to salvage/totaled vehicles per Carfax lookup. Store mgr claimed 'system glitch' then hung up.",
+    "expected_action": "decline",
+    "key_facts": [
+      "all apps from single store IP",
+      "VINs tied to totaled vehicles"
+    ]
+  },
+  {
+    "case_id": "C-004",
+    "case_type": "customer",
+    "merchant_category": "jewelry",
+    "lease_amount": 3100,
+    "account_age_days": 1,
+    "notes": "Cust applied 11/14 for 14k gold cuban link chain, maxing out $3,100 limit. Bank routing tied to Chime prepaid, balance $4.12, payroll deposits (font mismatch on paystub). Cust refused selfie ID re-verify at POS, walked out when clerk called support.",
+    "expected_action": "decline",
+    "key_facts": [
+      "altered paystub font mismatch",
+      "refused POS selfie verification"
+    ]
+  },
+  {
+    "case_id": "C-005",
+    "case_type": "customer",
+    "merchant_category": "appliances",
+    "lease_amount": 2150,
+    "account_age_days": 0,
+    "notes": "11/15 app for French door fridge. Device fingerprint linked to 6 prior charged-off accts under diff names in Q3. Delivery addr is vacant duplex listed for rent on Zillow. No answer on callback x3, VM full.",
+    "expected_action": "decline",
+    "key_facts": [
+      "device linked to 6 charged-off accounts",
+      "vacant rental delivery address"
+    ]
+  },
+  {
+    "case_id": "C-006",
+    "case_type": "merchant",
+    "merchant_category": "mattresses",
+    "lease_amount": 1980,
+    "account_age_days": 7,
+    "notes": "DreamRest Mattress Outlet. 11 apps in 72hrs, 100% approval-to-max-ticket ratio. Invoices show 'King Plush Set' on every order but merchant's wholesale supplier confirmed zero inventory delivered to this location since Sept. Owner unreachable.",
+    "expected_action": "decline",
+    "key_facts": [
+      "zero wholesale inventory at store",
+      "100% max-ticket concentration"
+    ]
+  },
+  {
+    "case_id": "C-007",
+    "case_type": "customer",
+    "merchant_category": "furniture",
+    "lease_amount": 2200,
+    "account_age_days": 0,
+    "notes": "11/13 app flagged for addr mismatch: DL shows Tampa FL, delivery addr in Savannah GA, IP in Jacksonville. Spoke w/ cust\u2014active duty Army PCS orders to Fort Stewart uploaded + military LES verified. Down pmt paid w/ debit card in cust name.",
+    "expected_action": "approve",
+    "key_facts": [
+      "verified military PCS orders",
+      "matching debit card down payment"
+    ]
+  },
+  {
+    "case_id": "C-008",
+    "case_type": "merchant",
+    "merchant_category": "tires_and_auto",
+    "lease_amount": 1350,
+    "account_age_days": 19,
+    "notes": "Spike alert: 18 leases in 2 days at Metro Auto Care (4x normal wkly avg). Checked promo logs\u2014merchant ran heavily advertised 'Black Friday Early Tire & Alignment' radio spot on 11/11. Called 4 random custs, all confirmed vehicle service & signed work orders.",
+    "expected_action": "approve",
+    "key_facts": [
+      "verified radio promotional campaign",
+      "customers confirmed completed vehicle service"
+    ]
+  },
+  {
+    "case_id": "C-009",
+    "case_type": "customer",
+    "merchant_category": "appliances",
+    "lease_amount": 1750,
+    "account_age_days": 2,
+    "notes": "Flagged for velocity: 3 apps in 48hrs from same cust IP & phone for washer/dryer & range. Cust recently bought first home (public deed recorded 11/04), first 2 apps were declined due to merchant SKU entry error before successful 3rd app. Bank acct open 6 yrs w/ steady direct deposit.",
+    "expected_action": "approve",
+    "key_facts": [
+      "prior apps were merchant SKU errors",
+      "6-year bank history and verified home purchase"
+    ]
+  },
+  {
+    "case_id": "C-010",
+    "case_type": "customer",
+    "merchant_category": "electronics",
+    "lease_amount": 1290,
+    "account_age_days": 45,
+    "notes": "2nd lease within 45 days triggered multi-lease rule; phone area code is NY while POS is in Dallas TX. Cust had paid 3 on-time biweekly pmts on 1st lease (paid off early 11/02), kept NY cell # after relocating for nursing contract (hospital badge & offer letter verified).",
+    "expected_action": "approve",
+    "key_facts": [
+      "prior lease paid off early on time",
+      "verified employer relocation documents"
+    ]
+  },
+  {
+    "case_id": "C-011",
+    "case_type": "customer",
+    "merchant_category": "furniture",
+    "lease_amount": 2650,
+    "account_age_days": 0,
+    "notes": "11/15 app for sectional sofa. Open banking link timed out so income/cashflow unverified; LexisNexis returned thin file (new credit entrant, age 22). Cust answered phone, sounded cooperative, promised to upload paystubs & DL front/back tonight.",
+    "expected_action": "escalate",
+    "key_facts": [
+      "open banking connection failed",
+      "awaiting promised income and ID documents"
+    ]
+  },
+  {
+    "case_id": "C-012",
+    "case_type": "merchant",
+    "merchant_category": "electronics",
+    "lease_amount": 2900,
+    "account_age_days": 8,
+    "notes": "TechZone Mobile submitted 5 high-ticket iPhone/iPad leases on 11/14. Storefront Google Street View image is from 2019 showing an empty lot; business license lookup pending state portal maintenance. Merchant rep sent blurry lease receipts.",
+    "expected_action": "escalate",
+    "key_facts": [
+      "outdated Street View and unavailable state license lookup",
+      "blurry receipts require senior verification"
+    ]
+  },
+  {
+    "case_id": "C-013",
+    "case_type": "customer",
+    "merchant_category": "jewelry",
+    "lease_amount": 2450,
+    "account_age_days": 1,
+    "notes": "11/14 app for engagement ring. IDV selfie passed liveness check, but bank routing belongs to small regional credit union not supported by Plaid, and employer HR line goes to automated voicemail. Review before release.",
+    "expected_action": "escalate",
+    "key_facts": [
+      "unsupported credit union prevents automated bank check",
+      "employer verification pending"
+    ]
+  },
+  {
+    "case_id": "C-014",
+    "case_type": "merchant",
+    "merchant_category": "tires_and_auto",
+    "lease_amount": 1800,
+    "account_age_days": 34,
+    "notes": "3 of 9 recent leases at Quality Wheels had first-payment ACH returns (R01 NSF). No clear signs of synthetic IDs or shared devices. Need Sr Risk analyst cohort check before freezing merchant.",
+    "expected_action": "escalate",
+    "key_facts": [
+      "cluster of early R01 NSF returns",
+      "unclear if credit quality or bust-out ring"
+    ]
+  },
+  {
+    "case_id": "C-015",
+    "case_type": "customer",
+    "merchant_category": "appliances",
+    "lease_amount": 1950,
+    "account_age_days": 14,
+    "notes": "11/15 app for laundry pair. Strong 710 VantageScore, DL selfie matched, Plaid shows $4,200/mo direct deposit at Wells Fargo open 4 yrs, delivery addr matches DL. App signed via remote desktop tool (AnyDesk) from an overseas IP.",
+    "expected_action": "decline",
+    "key_facts": [
+      "remote desktop session (AnyDesk) active at signing",
+      "overseas IP address despite clean credit profile"
+    ]
+  },
+  {
+    "case_id": "C-016",
+    "case_type": "merchant",
+    "merchant_category": "furniture",
+    "lease_amount": 2100,
+    "account_age_days": 62,
+    "notes": "Oakridge Home Furnishings, active 2 mos, steady 4-6 leases/wk, clean customer IDs, signed delivery PODs on all orders, zero chargebacks so far. Cross-check of merchant ACH payout bank acct shows routing/acct # matches a previously terminated fraud merchant ('Apex Sofa Liquidators') banned in Q1.",
+    "expected_action": "escalate",
+    "key_facts": [
+      "payout bank account matches previously banned merchant",
+      "all front-end customer and delivery checks appear clean"
+    ]
+  }
+]
